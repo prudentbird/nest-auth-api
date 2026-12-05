@@ -22,7 +22,10 @@ describe('Auth (e2e)', () => {
 
   it('registers, logs in and reads the profile', async () => {
     const creds = { email: 'a@b.com', password: 'password123' };
-    await request(app.getHttpServer()).post('/auth/register').send(creds).expect(201);
+    await request(app.getHttpServer())
+      .post('/auth/register')
+      .send(creds)
+      .expect(201);
     const login = await request(app.getHttpServer())
       .post('/auth/login')
       .send(creds)

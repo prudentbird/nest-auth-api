@@ -20,7 +20,11 @@ export class UsersService {
   }
 
   create(email: string, passwordHash: string): User {
-    const user = { id: this.nextId++, email: email.toLowerCase(), passwordHash };
+    const user = {
+      id: this.nextId++,
+      email: email.toLowerCase(),
+      passwordHash,
+    };
     this.users.push(user);
     return user;
   }

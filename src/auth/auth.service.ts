@@ -27,6 +27,11 @@ export class AuthService {
     if (!user || !(await bcrypt.compare(password, user.passwordHash))) {
       throw new UnauthorizedException('Invalid credentials');
     }
-    return { accessToken: await this.jwt.signAsync({ sub: user.id, email: user.email }) };
+    return {
+      accessToken: await this.jwt.signAsync({
+        sub: user.id,
+        email: user.email,
+      }),
+    };
   }
 }
