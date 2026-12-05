@@ -124,3 +124,7 @@ Nest is an MIT-licensed open source project. It can grow thanks to the sponsors 
 ## License
 
 Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+
+# CI
+
+> This repository has a github workflow for running CI. the workflow runs tests, lint, format check and builds the project to catch any issues before merging to main. or on any change to the main branch
